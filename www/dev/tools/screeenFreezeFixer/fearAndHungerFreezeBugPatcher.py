@@ -3,6 +3,8 @@ import tkinter as tk
 from tkinter import filedialog
 import re
 
+import utils.transport
+import utils.session
 # Create the main window
 root = tk.Tk()
 root.title("Selected Fear and hunger game (\"game.exe\" on windows, \"game\" on lnx\mac): ")
